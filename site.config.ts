@@ -9,10 +9,11 @@ export const site: SiteConfig = {
   siteUrl: "https://jaydstylez-ca.vercel.app",
 
   theme: {
+    wordmark: "display",
     preset: "salon-chic",
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Braider in Etobicoke",
